@@ -21,3 +21,4 @@ This course is an overview of information technology (IT) and introduces student
 | [storage]({{ site.baseurl }}/Slides/ITEC/storage) | | – | …Loading |
 | [System Software]({{ site.baseurl }}/Slides/ITEC/system_software) | | – | …Loading |
 | [Application Software]({{ site.baseurl }}/Slides/ITEC/application_software) | | – | …Loading |
+| [Computer Network]({{ site.baseurl }}/Slides/ITEC/computer_network) | | – | …Loading |
