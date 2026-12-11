@@ -84,10 +84,10 @@ By the end of this course, students will be able to design, implement, and deplo
 
 | Criteria | Percentage |
 |--------|------------|
-| Lab | 30% |
-| Quizzes | 15% |
+| Lab | 25% |
+| Quizzes | 10% |
 | Assignment | 5% |
-| Midterm Exam | 10% |
+| Midterm Exam | 20% |
 | Mini Project | 15% | 
 | Final Project & Presentation  | 25% |
 
